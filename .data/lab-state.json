@@ -1,0 +1,11 @@
+{
+  "history": [],
+  "settings": {
+    "operatorName": "admin",
+    "requestTimeoutMs": 8000,
+    "customUserAgent": "SebastianCyberTools/1.0 (Defensive-Audit)",
+    "courseName": "Projeto Final — Cibersegurança e Pentest",
+    "studentName": "Sebastian",
+    "authorizationScope": "Apenas alvos autorizados e artefactos locais do laboratório"
+  }
+}

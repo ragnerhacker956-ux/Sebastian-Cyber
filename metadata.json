@@ -1,0 +1,6 @@
+{
+  "name": "Sebastian Cyber Tools",
+  "description": "Plataforma de análise defensiva, auditoria web/SSL, forense digital, inspeção de logs e inteligência OSINT para laboratório de cibersegurança.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
